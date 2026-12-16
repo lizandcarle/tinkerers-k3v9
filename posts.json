@@ -1,1 +1,42 @@
-[]
+[
+ {
+  "date": "2026-12-16",
+  "title": "Tinkerer's Corner",
+  "items": [
+   {
+    "h": "MiSTer gets 97 more arcade games",
+    "what": "A new set of NMK16 cores (Thunder Dragon, Power Instinct and friends) landed in MiSTer's main distribution on 9 Dec.",
+    "why": "It's FPGA, not emulation: the board pretends to be the original circuits.",
+    "mine": "Your MiSTer picks them up with an ordinary update.",
+    "url": "https://www.arcadepunks.com/nmk16-lands-on-mister-97-arcade-sets-from-thunder-dragon-to-power-instinct/"
+   },
+   {
+    "h": "Real pinball brains on a PC",
+    "what": "UnSpike runs the actual game software from Stern's SPIKE 2 pinball machines on a Windows PC, driving a Visual Pinball X table as the playfield.",
+    "why": "It's the real rules and code, not a remake.",
+    "mine": "Pinball cousin of your SideQuest tables.",
+    "url": "https://www.arcadepunks.com/unspike-runs-sterns-real-spike-2-pinball-code-on-a-windows-pc-with-vpx-tables/"
+   },
+   {
+    "h": "Your street as a Mario 64 level",
+    "what": "Earth64 lets you draw a box on a satellite map anywhere and get back a playable Super Mario 64 level of that exact spot.",
+    "why": "It's absurd, and it works.",
+    "mine": "1080 4th Ave A West, triple-jump edition.",
+    "url": "https://www.arcadepunks.com/earth64-turns-any-real-place-on-the-map-into-a-playable-super-mario-64-level/"
+   },
+   {
+    "h": "A dad's vinyl-record game console",
+    "what": "Simon Edwardsson built Skiva, a Raspberry Pi 5 console where every game is a 3D-printed mini vinyl record with an NFC tag inside: drop the record, the game loads.",
+    "why": "It turns a menu into an object kids can hold.",
+    "url": "https://www.arcadepunks.com/skiva-a-dads-raspberry-pi-5-console-loads-games-from-3d-printed-nfc-vinyls/"
+   },
+   {
+    "h": "A whole 1990s PC, rebuilt in an FPGA",
+    "what": "z86 is an open-source Pentium Pro-class processor plus a PC around it; it boots DOS, Windows 95/98 and Linux and plays Quake.",
+    "why": "Someone rebuilt the chip itself from scratch.",
+    "mine": "The MiSTer crowd's next frontier.",
+    "url": "https://www.arcadepunks.com/z86-puts-an-open-source-pentium-pro-pc-on-fpga-and-it-runs-quake-and-windows-95/"
+   }
+  ]
+ }
+]
