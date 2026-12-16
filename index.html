@@ -12,6 +12,11 @@
 :root[data-theme="dark"]{--bg:#16140f;--card:#1f1c16;--fg:#ece6da;--muted:#a39b8d;--rule:#332e25;--accent:#e08a5c;--link:#7fb7e0}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 Georgia,"Iowan Old Style",serif}
+/* Retro doodle wallpaper (Marvin, 16 Dec 2026): faint, behind everything; inverted and dimmer in dark mode */
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:url(img/bg-tile.jpg) repeat;background-size:480px;opacity:.4;pointer-events:none}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) body::before{filter:invert(1) hue-rotate(180deg);opacity:.1}}
+:root[data-theme="dark"] body::before{filter:invert(1) hue-rotate(180deg);opacity:.1}
+header{text-shadow:0 0 6px var(--bg),0 0 12px var(--bg)}
 header{max-width:720px;margin:0 auto;padding:28px 16px 8px}
 h1{font:700 30px/1.15 -apple-system,system-ui,sans-serif;margin:0;letter-spacing:-.5px}
 header p{margin:6px 0 0;color:var(--muted);font-size:15px}
