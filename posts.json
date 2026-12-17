@@ -1,5 +1,39 @@
 [
  {
+  "date": "2026-12-17",
+  "title": "GT3 in VR, a desktop on an ESP32, Analogue wakes up",
+  "items": [
+   {
+    "h": "🏎 Gran Turismo 3, rebuilt and in VR on the Quest",
+    "what": "GT3 Revisited is an open-source reimplementation of the PS2 classic's engine for Windows, Mac, Linux, Android, iOS and Meta Quest: original physics and AI, modern renderer, 16-player online. Bring your own disc; no game data included.",
+    "why": "A 2001 driving sim you can now sit inside.",
+    "mine": "The Quest that runs Beat Saber can take it.",
+    "url": "https://github.com/matt-pulsipher/GT3-revisited"
+   },
+   {
+    "h": "🖥 V OS: a retro desktop on an ESP32 board",
+    "what": "A tiny windowed OS for ESP32-S3 touch-screen boards: Bluetooth mouse, paint, MP3 player, internet radio, spreadsheet and its own scripting language. Boots in about a second.",
+    "why": "A palm-sized dev board becomes a mini retro computer, or a dedicated clock or radio.",
+    "mine": "",
+    "url": "https://volosprojects.net/"
+   },
+   {
+    "h": "🎮 Analogue updates the Super Nt and Mega Sg after three years",
+    "what": "New firmware (Super Nt 5.5) for the FPGA SNES and Mega Drive clones, the first since 2023, laying groundwork for the Super Nt+ and Mega Sg+ with wireless controllers.",
+    "why": "Long-dormant hardware getting support again.",
+    "mine": "Same FPGA idea as the MiSTer, one console per box.",
+    "url": "https://www.timeextension.com/news/2026/12/analogue-just-updated-its-super-nt-and-mega-sg-fpga-consoles-for-the-first-time-in-over-three-years"
+   },
+   {
+    "h": "💅 A cyberdeck inside a Polly Pocket",
+    "what": "A Raspberry Pi 4 and 5-inch touchscreen built into the clamshell toy. Closed, it's a 1990s Polly Pocket; open, a computer.",
+    "why": "Peak stealth-computing whimsy, with a build log.",
+    "mine": "",
+    "url": "https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "title": "Tinkerer's Corner",
   "items": [
