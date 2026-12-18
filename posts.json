@@ -1,5 +1,39 @@
 [
  {
+  "date": "2026-12-18",
+  "title": "macOS on a Pi, a new Master System shooter, Heroes II on a Spectrum",
+  "items": [
+   {
+    "h": "🍏 macOS booting on a Raspberry Pi 5",
+    "what": "ProjectMalum is an open-source effort that gets macOS running on a Raspberry Pi 5: slow, but basic apps really open.",
+    "why": "The Hackintosh was declared dead when Apple left Intel. Nobody told the Pi.",
+    "mine": "",
+    "url": "https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/"
+   },
+   {
+    "h": "🚀 Hyper Valley: a new free Sega Master System shooter",
+    "what": "A two- or five-minute score-attack shmup from homebrew developer Bad Computer, out early for Christmas; runs on real hardware, FPGA systems and emulators.",
+    "why": "Brand-new games for a 1986 console keep coming.",
+    "mine": "Drop it on the MiSTer's Master System core.",
+    "url": "https://www.timeextension.com/news/2026/12/hyper-valley-is-a-new-caravan-like-shmup-for-the-sega-master-system-inspired-by-hudson-softs-final-soldier"
+   },
+   {
+    "h": "🗡 Heroes of Might and Magic II on a ZX Spectrum clone",
+    "what": "A fan port of the 1996 strategy classic to the ZX Evolution, a modern Spectrum-compatible board with an extra video card.",
+    "why": "A full fantasy war game on 8-bit hardware.",
+    "mine": "",
+    "url": "https://hackaday.com/2026/12/17/heroes-of-might-and-magic-ii-ported-to-the-zx-evolution/"
+   },
+   {
+    "h": "🎛 An emergency-stop button turned USB volume knob",
+    "what": "An old industrial e-stop box rebuilt with a Raspberry Pi Pico 2 as a desk music controller.",
+    "why": "The most satisfying mute button imaginable.",
+    "mine": "",
+    "url": "https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-17",
   "title": "GT3 in VR, a desktop on an ESP32, Analogue wakes up",
   "items": [
