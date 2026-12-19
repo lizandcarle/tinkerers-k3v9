@@ -1,5 +1,46 @@
 [
  {
+  "date": "2026-12-19",
+  "title": "Tinkerer's Corner",
+  "items": [
+   {
+    "h": "Venture: play your Quest games on PC VR",
+    "what": "A free, open-source emulator that runs the Quest games you own on a PC VR headset, on Windows or Linux, downloading them from Meta's servers; over 100 games work.",
+    "why": "Your Quest library stops being tied to the headset.",
+    "mine": "",
+    "url": "https://github.com/Villagers654/Venture"
+   },
+   {
+    "h": "FlatOut 2 becomes a standalone Quest VR game",
+    "what": "A mod turns the 2006 demolition-derby racer into a standalone Quest game with motion-control steering.",
+    "why": "The flat-games-go-VR wave keeps landing real classics.",
+    "mine": "",
+    "url": "https://www.youtube.com/watch?v=i9d1CuZZBIE"
+   },
+   {
+    "h": "A Linux handheld turned radio command centre",
+    "what": "A ClockworkPi uConsole becomes a dashboard for the radio signals around you, built mostly with an AI coding assistant.",
+    "why": "Vibe-coding makes niche hobby tools a weekend project.",
+    "mine": "",
+    "url": "https://www.howtogeek.com/i-turned-my-linux-handheld-computer-into-a-radio-command-center/"
+   },
+   {
+    "h": "Local models: Mistral 5 Nano",
+    "what": "Mistral's new open-weight 'Nano' is 95B parameters (6.7B active) with weights around 60 GB.",
+    "why": "Runs on a 64 GB Mac; too big for 48 GB.",
+    "mine": "",
+    "url": "https://laurencemoroney.com/2026/12/18/mistral-5-nano-open-weights.html"
+   },
+   {
+    "h": "Retroid Pocket Flip 3 teased for 2027",
+    "what": "The clamshell Android emulation handheld gets a sequel.",
+    "why": "",
+    "mine": "",
+    "url": "https://retrododo.com/retroid-teases-new-pocket-flip-3-handheld-dropping-in-2027/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-18",
   "title": "macOS on a Pi, a new Master System shooter, Heroes II on a Spectrum",
   "items": [
