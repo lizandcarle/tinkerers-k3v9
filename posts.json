@@ -1,5 +1,39 @@
 [
  {
+  "date": "2026-12-20",
+  "title": "Tinkerer's Corner",
+  "items": [
+   {
+    "h": "🎮 SD2SNES+ v3 firmware: netplay on a real SNES",
+    "what": "Luan Freitas's overhaul of the FXPak Pro firmware adds netplay and cloud saves through an ESP32-S3, plus updates from the SNES menu. It is free and reversible.",
+    "why": "It turns a flash cart into an online console.",
+    "mine": "",
+    "url": "https://retrorgb.com/sd2snes-v3-firmware-released.html"
+   },
+   {
+    "h": "📱 PhantomLink revives N-Gage online play",
+    "what": "It restores Bluetooth and internet multiplayer for N-Gage games such as Pocket Kingdom.",
+    "why": "The taco phone rides again.",
+    "mine": "",
+    "url": "https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/"
+   },
+   {
+    "h": "🧠 Local models: Meta's Muse Glimmer 1.5",
+    "what": "A dense 30B open-weight model with its own local runtime and an official 4-bit build for compatible Macs. It needs about 23GB of VRAM on a GPU.",
+    "why": "A Strix Halo box runs it easily; a 24GB Mac is a squeeze.",
+    "mine": "",
+    "url": "https://dev.meta.ai/models/muse-glimmer"
+   },
+   {
+    "h": "🌰 Farewell Christopher Curry",
+    "what": "Hackaday remembers the Acorn co-founder behind the BBC Micro.",
+    "why": "A founding name of British home computing.",
+    "mine": "",
+    "url": "https://hackaday.com/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-19",
   "title": "Tinkerer's Corner",
   "items": [
