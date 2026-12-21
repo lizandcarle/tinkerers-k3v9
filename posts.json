@@ -1,5 +1,39 @@
 [
  {
+  "date": "2026-12-21",
+  "title": "Tinkerer's Corner",
+  "items": [
+   {
+    "h": "🕹 Street Fighter III arrives on MiSTer",
+    "what": "The Coin-Op Collection released a beta of its Capcom CP System III core (six cores, 13 Dec): Street Fighter III, JoJo's Bizarre Adventure.",
+    "why": "CPS3 was long called out of reach for FPGA.",
+    "mine": "",
+    "url": "https://www.google.com/search?q=Coin-Op+Collection+CPS3+MiSTer+beta"
+   },
+   {
+    "h": "💿 A second PlayStation core for MiSTer",
+    "what": "Kuba-J's PSFPGA core, based on the original PS-FPGA project, posted a preview build on 19 Dec.",
+    "why": "Two independent PS1 cores means faster fixes.",
+    "mine": "",
+    "url": "https://github.com/Kuba-J/PSFPGA_MiSTer"
+   },
+   {
+    "h": "📀 A DVD player for the Sega Genesis",
+    "what": "A modder built a top-loading DVD drive that streams through the Genesis expansion port, decoded by a Teensy 4.1.",
+    "why": "A 1994 add-on that never was, made real.",
+    "mine": "",
+    "url": "https://hackaday.com/tag/pga2350/"
+   },
+   {
+    "h": "🎮 Fightbox R10 rotary arcade stick",
+    "what": "A USB arcade controller with an LS-30-style rotary stick for twist-to-aim classics like Ikari Warriors.",
+    "why": "Rare hardware for a rare genre.",
+    "mine": "",
+    "url": "https://retrorgb.com/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-20",
   "title": "Tinkerer's Corner",
   "items": [
