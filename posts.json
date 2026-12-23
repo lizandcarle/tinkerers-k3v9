@@ -1,5 +1,81 @@
 [
  {
+  "date": "2026-12-23",
+  "title": "Tinkerer's Corner",
+  "items": [
+   {
+    "h": "🖥 z486 MiSTer core: another big speed jump",
+    "what": "nand2mario's 486 PC core for MiSTer posted a 22 Dec build that beats its 11 Dec build by 23% in 3DBench (106 FPS), 15% in Doom (48.6 FPS on demo3, high detail) and 44% in Quake (16.8 FPS, up from 8.4 in October).",
+    "why": "An FPGA recreating a 486 is now fast enough for proper Doom-era DOS gaming, and the gains keep coming every couple of weeks.",
+    "mine": "All three MiSTers can take it: drop the new release in and run Doom.",
+    "url": "https://github.com/nand2mario/z486_MiSTer/releases"
+   },
+   {
+    "h": "✈️ PaperPlaneOS: handheld firmware that boots in 1.2 seconds",
+    "what": "A new open-source custom firmware built from scratch on mainline Linux, booting H700 Anbernic devices to a usable menu in about 1.2 s (RK3326 devices under 2 s), with full RetroArch, PortMaster, RetroAchievements, a built-in scraper, Syncthing and Tailscale. Public beta, top post on r/SBCGaming today (323 upvotes).",
+    "why": "Instant-on is the thing that makes a handheld feel like a Game Boy instead of a phone.",
+    "mine": "Not for your RG353VS/RG353P yet: they use the RK3566 chip, which is not on its list. Worth watching for a port.",
+    "url": "https://www.reddit.com/r/SBCGaming/comments/1yr7x30/"
+   },
+   {
+    "h": "🍎 A Mac Classic spent two years on a hot Canadian roof",
+    "what": "John at CelGenStudios left a vintage Macintosh Classic on his roof for two years to test how well an old Mac stands up to the elements.",
+    "why": "Pure, pointless, glorious science on old Apple hardware.",
+    "mine": "Your old Macs: a reason to keep them indoors.",
+    "url": "https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof/"
+   },
+   {
+    "h": "👾 Dead Space (2008) running natively on Quest",
+    "what": "chortdev, who made the Dead Space 2 VR mod, has released a beta of the original Dead Space as a standalone Quest port with 6DOF motion controls. Top post on r/OculusQuest today.",
+    "why": "Flat-to-VR without a PC: a full console-era horror game reworked to run on the headset itself.",
+    "mine": "Standalone, so it runs on the Quest itself with no PC; install from the GitHub release (beta, expect rough edges).",
+    "url": "https://github.com/chortdev/DeadSpaceQuestStandalone/releases"
+   },
+   {
+    "h": "🐍 MGS5VR: Metal Gear Solid V gets a native VR mod",
+    "what": "An experimental open-source (MIT) OpenXR mod for The Phantom Pain and Ground Zeroes with tracked hands, physical binoculars and equipment you grab off your body. A 21 Dec update added new free-play interactions; nightly builds available.",
+    "why": "Native stereo rather than an injector, so it feels built-in rather than bolted on.",
+    "mine": "PC VR only: would need the GTX 1080 PC plus a Link cable or Air Link to the Quest.",
+    "url": "https://github.com/nikamigaming-create/MGS5VR"
+   },
+   {
+    "h": "🎄 Lonely House XR: walk the Home Alone house in Quest Browser",
+    "what": "A free fan recreation of the McCallister house: all four floors, the scary basement, the sled down the stairs and the zipline to the treehouse. Friends can join from phones or computers.",
+    "why": "Seasonal, silly, and needs no install at all.",
+    "mine": "Open lonelyhouse.co in Quest Browser and choose Play in VR; good for guests over Christmas.",
+    "url": "https://lonelyhouse.co/"
+   },
+   {
+    "h": "📱 Qwen4-35B running on two broken-screen phones",
+    "what": "A hobbyist strung together two OnePlus Open phones with cracked inner screens ($340 total including 2.5 Gb Ethernet adapters) using llama.cpp RPC, running Qwen4-35B-A3B at Q4 with 250k context: 115 tokens/s reading, 25 tokens/s writing.",
+    "why": "Salvaged phones as a pocket AI cluster. 1,124 upvotes on r/LocalLLaMA.",
+    "mine": "Same model as your 48 GB Mac mini baseline, so a useful speed reference: the mini should do better.",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yrgo3c/"
+   },
+   {
+    "h": "🧮 A chatbot that fits on a Casio calculator",
+    "what": "USTM-1 is a 155,000-parameter language model (about 98 KB of weights) that holds a multi-turn English conversation, in character as a tsundere, on a Casio graphing calculator. Trained on laptop-class integrated graphics; open weights and code.",
+    "why": "The opposite end of the scale from frontier models, and very funny.",
+    "mine": "",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yr8ia6/"
+   },
+   {
+    "h": "📊 Hugging Face launches a Local LLM Leaderboard",
+    "what": "Hugging Face's new leaderboard scores specific quantised files, not just models, on coding-agent benchmarks, and plots intelligence against memory needed. Version 0.1, coding tests only for now. Top post on r/LocalLLaMA (1,871 upvotes).",
+    "why": "Answers the actual home question: which exact file should I download for the memory I have?",
+    "mine": "The right tool for picking the January model for the Mac mini.",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yr9gjd/"
+   },
+   {
+    "h": "🔓 Uncensored Mistral 5 Nano squeezes under 48 GB",
+    "what": "An \"Unbound\" (refusal-removed) build of Mistral 5 Nano (95B parameters, 7B active) ships GGUF files down to 27.3 GiB. The 4-bit build is about 55 GiB.",
+    "why": "First uncensored model of this size class with a file that physically fits a 48 GB Mac. Not a full alert: the version that fits is far below 4-bit, and no evidence yet that it beats Qwen4-35B.",
+    "mine": "Mac mini watch: no switch recommended yet.",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yr0wy7/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-22",
   "title": "Tinkerer's Corner",
   "items": [
