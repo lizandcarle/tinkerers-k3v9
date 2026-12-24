@@ -1,5 +1,81 @@
 [
  {
+  "date": "2026-12-24",
+  "title": "Christmas Eve: free Gamestation Go games, Crazy Taxi on MiSTer, L4D2 on Quest",
+  "items": [
+   {
+    "h": "🎮 Free Christmas games for the Atari Gamestation Go",
+    "what": "A December pack of 15 free community games for the Gamestation Go, plus an open game jam on itch.io.",
+    "why": "A trackball-and-spinner retro box suddenly has a homebrew scene feeding it.",
+    "mine": "Fits your Gamestation Go once the community firmware (and Community SD 2.9.1) is on it, the same firmware the real-Pac-Man plan needs.",
+    "url": "https://www.moddb.com/news/gamestation-go-jam-is-open-december-2026-game-pack-with-15-free-games"
+   },
+   {
+    "h": "🎮 Crazy Taxi on MiSTer: ARM runs the game, FPGA draws it",
+    "what": "A fan decompilation runs on MiSTer's ARM chip while the FPGA emulates the Dreamcast/NAOMI PowerVR2 graphics chip natively.",
+    "why": "A hybrid route to consoles once thought too big for MiSTer.",
+    "mine": "Any of your three MiSTers (Pinedra Collection).",
+    "url": "https://www.reddit.com/r/MiSTerFPGA/comments/1yprh0g"
+   },
+   {
+    "h": "🎮 MiSTer's 486 PC core gets faster again",
+    "what": "Latest z486 build: Quake +44%, DOOM to 48.6 fps high detail.",
+    "why": "A 1993 DOS gaming PC rebuilt in reprogrammable hardware, improving monthly.",
+    "mine": "MiSTer.",
+    "url": "https://github.com/nand2mario/z486_MiSTer/releases"
+   },
+   {
+    "h": "🎮 Plex and Jellyfin for MiSTer hit 1.0",
+    "what": "Out of beta after 57 versions, with playlists and queues, no Patreon gate.",
+    "why": "The retro box under the TV doubles as a media player.",
+    "mine": "MiSTer plus the Plex library.",
+    "url": "https://www.reddit.com/r/MiSTerFPGA/comments/1ys1202"
+   },
+   {
+    "h": "🎮 Animal Crossing natively ported to the Miyoo Mini",
+    "what": "'Minimals': a native port built on the fan decompilation, 60 fps, no emulation.",
+    "why": "Decompilations keep turning impossible ports into weekend projects.",
+    "mine": "Not for your kit (Miyoo), same trick as Crazy Taxi.",
+    "url": "https://www.reddit.com/r/SBCGaming/comments/1yrpsmu"
+   },
+   {
+    "h": "🎮 Anbernic RG DDS may ship with recycled storage chips",
+    "what": "A new unit showed a 2022 chip already 40–50% worn.",
+    "why": "Worth knowing before the next Anbernic purchase.",
+    "mine": "Your RG353P and RG35XX SP run off microSD: unaffected.",
+    "url": "https://www.reddit.com/r/SBCGaming/comments/1yrs375"
+   },
+   {
+    "h": "🥽 Left 4 Dead 2 running standalone on Quest 2",
+    "what": "A work-in-progress flat-to-VR port running natively on the headset.",
+    "why": "Exactly the flat-to-VR wave in the SideQuest world.",
+    "mine": "Your Quest, once released.",
+    "url": "https://www.reddit.com/r/OculusQuest/comments/1ys6cdv"
+   },
+   {
+    "h": "🥽 Alien: Isolation maps on a Quest-native renderer",
+    "what": "A developer rendered Alien: Isolation's station at full resolution with an engine built for mobile GPUs.",
+    "why": "Shows how much better ports look when built for the Quest, not translated.",
+    "mine": "Quest (demo).",
+    "url": "https://www.reddit.com/r/OculusQuest/comments/1ysb7et"
+   },
+   {
+    "h": "🤖 A 26B reasoning model in 4.8 GB",
+    "what": "Neutrino-2 claims 98.8% of the original's accuracy at 1/11th the size, 100+ tokens/s on a 16 GB MacBook Air.",
+    "why": "If it holds up, a serious model on a laptop.",
+    "mine": "Candidate for the January GTX 1080 experiment; claims unverified.",
+    "url": "https://www.fermionresearch.com/research/neutrino-2/"
+   },
+   {
+    "h": "🤖 Let an AI tune your local AI",
+    "what": "An AI-run optimization of llama.cpp settings took one setup from 22 to ~90 tokens/s.",
+    "why": "The fiddliest part of home models, delegated.",
+    "mine": "Do this before judging the GTX 1080 box.",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ys1nvf"
+   }
+  ]
+ },
+ {
   "date": "2026-12-23",
   "title": "Tinkerer's Corner",
   "items": [
