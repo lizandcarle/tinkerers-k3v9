@@ -1,5 +1,81 @@
 [
  {
+  "date": "2026-12-25",
+  "title": "Christmas Day: MiSTer for vertical cabs, Zelda OoT in VR, the 48 GB gap",
+  "items": [
+   {
+    "h": "🎮 MiSTer-TATE: one-button MiSTer for vertical arcade cabinets",
+    "what": "A Pandora-box style MiSTer setup that auto-rotates every vertical game correctly, tested game by game with a webcam rig.",
+    "why": "Fixes vertical games coming up sideways or in the wrong menu.",
+    "mine": "Your Pac-Man Arcade1Up (vertical screen) plus the spare MiSTer: the missing software half of that mod.",
+    "url": "https://github.com/rtype-cpu/MiSTer-TATE"
+   },
+   {
+    "h": "🎮 Worn handheld storage goes mainstream",
+    "what": "Notebookcheck reports new handhelds shipping with old, half-worn storage chips.",
+    "why": "Buyer beware for the next handheld.",
+    "mine": "Safe: RG353P runs ROCKNIX off microSD (eMMC wiped); RG35XX SP is SD-only.",
+    "url": "https://www.notebookcheck.net/User-scans-flag-heavily-worn-storage-in-new-retro-gaming-handhelds-from-popular-brands.1487750.0.html"
+   },
+   {
+    "h": "🎮 Retroid Flip 3 specs",
+    "what": "A new clamshell Android handheld the community is calling endgame.",
+    "why": "The clamshell form factor keeps improving.",
+    "mine": "Not your kit; file under 'if the RG35XX SP dies'.",
+    "url": "https://www.reddit.com/r/SBCGaming/comments/1ysj9ma"
+   },
+   {
+    "h": "🥽 OcarinaQuest: Zelda OoT in first-person VR",
+    "what": "Unofficial VR conversion of Ocarina of Time 3D on SideQuest.",
+    "why": "Flat-to-VR at its most ambitious.",
+    "mine": "Standalone needs Quest 3/3S; Quest 2 via PC VR only.",
+    "url": "https://sidequestvr.com/app/65768/"
+   },
+   {
+    "h": "🥽 Three.js browser games in VR",
+    "what": "A free open-source PC VR extension that puts 3D browser games into a headset.",
+    "why": "Thousands of web games become VR games with no porting.",
+    "mine": "PC VR via Quest Link; the GTX 1080 box could drive it.",
+    "url": "https://www.reddit.com/r/OculusQuest/comments/1ysj74k"
+   },
+   {
+    "h": "🥽 'Your House Is On Fire' in mixed reality",
+    "what": "Quest MR fire-physics sim: heat, airflow, destruction, play firefighter.",
+    "why": "Mixed reality doing something genuinely new.",
+    "mine": "Quest.",
+    "url": "https://www.reddit.com/r/OculusQuest/comments/1ysqe50"
+   },
+   {
+    "h": "🥽 Legendary Hunter VR",
+    "what": "A Duck Hunt-inspired VR shooter.",
+    "why": "NES nostalgia, room-scale.",
+    "mine": "Quest.",
+    "url": "https://www.meta.com/experiences/3607072296057870/"
+   },
+   {
+    "h": "🤖 Frontier AI reaches 48 GB laptops in ~11 months",
+    "what": "Tom's Hardware: laptop-sized models trail the frontier by 5–7 months on coding and science, 2+ years on facts.",
+    "why": "Puts a number on what a 48 GB machine buys you.",
+    "mine": "The figure behind the Mac-mini question.",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts"
+   },
+   {
+    "h": "🤖 Qwen4 35B driving Blender",
+    "what": "A local model operating Blender through a DeepSeek-built harness.",
+    "why": "Local models doing real 3D work.",
+    "mine": "Your 48 GB baseline model, in action.",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ysjlle"
+   },
+   {
+    "h": "🤖 The world's safest AI",
+    "what": "A joke model that only says 'Merry Christmas!'",
+    "why": "Festive alignment.",
+    "mine": "Christmas.",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yss4uf"
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "title": "Christmas Eve: free Gamestation Go games, Crazy Taxi on MiSTer, L4D2 on Quest",
   "items": [
