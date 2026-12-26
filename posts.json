@@ -1,5 +1,81 @@
 [
  {
+  "date": "2026-12-26",
+  "title": "Boxing Day: Descent in VR, Plex on MiSTer, Megabonk on e-waste",
+  "items": [
+   {
+    "h": "🎮 Megabonk ported to cheap Linux handhelds",
+    "what": "A PortMaster port that holds about 30fps through the first boss on an Anbernic RG35XX; runs on RK3326 devices and up. Work in progress.",
+    "why": "A current indie hit on hardware that costs less than the game's fanbase spends on snacks.",
+    "mine": "Should run on your RG35XX SP and RG353P.",
+    "url": "https://reddit.com/comments/1ytjxex"
+   },
+   {
+    "h": "🎮 Donkey Kong DX: Game Boy Donkey Kong, colourised",
+    "what": "A new patch that gives the 1994 Game Boy Donkey Kong a crisp colour version.",
+    "why": "One of the best Game Boy games, now in colour.",
+    "mine": "Fits both your handhelds (any Game Boy emulator).",
+    "url": "https://www.marcrobledo.com/game-boy/donkey-kong-dx/"
+   },
+   {
+    "h": "📺 MZ Plex and Jellyfin for MiSTer reach 1.0",
+    "what": "Out of beta after 57 betas, with playlist and queue support and new screensavers; playback no longer gated by a Patreon code.",
+    "why": "Your MiSTer becomes a media player too.",
+    "mine": "Fits your MiSTers, and pairs with your Plex server.",
+    "url": "https://reddit.com/comments/1ys1202"
+   },
+   {
+    "h": "🗂 MiSTer Pat's GUI: a proper launcher",
+    "what": "Free, open-source frontend with box art, playlists and RetroAchievements.",
+    "why": "Stops the folder-tree scrolling.",
+    "mine": "Fits your MiSTers.",
+    "url": "https://reddit.com/comments/1yq80v7"
+   },
+   {
+    "h": "🕹 Atari Gamestation: the holiday owners' thread",
+    "what": "Top r/SBCGaming post of the day (368 upvotes): a new owner asking what to do with one.",
+    "why": "A busy thread on exactly this device.",
+    "mine": "Your Gamestation Go: worth a skim.",
+    "url": "https://reddit.com/comments/1ytjebr"
+   },
+   {
+    "h": "🥽 DXX-Reality: Descent remastered for standalone VR",
+    "what": "Free fan-made VR remaster of Descent (1995), built on DXX-Rebirth, on SideQuest; released on the 32nd anniversary of the shareware.",
+    "why": "Six-degrees-of-freedom flight was always meant for a headset.",
+    "mine": "Your Quest (SideQuest).",
+    "url": "https://reddit.com/comments/1ytaklk"
+   },
+   {
+    "h": "🥽 Smash Hit VR fixed for modern Quests",
+    "what": "Free, unofficial v1.0 that restores the mobile-VR classic, which no longer displayed correctly on recent headsets.",
+    "why": "Preservation of an old VR favourite.",
+    "mine": "Your Quest (SideQuest).",
+    "url": "https://reddit.com/comments/1ytbn4a"
+   },
+   {
+    "h": "🥽 OrbusVR Renewed: a VR MMO brought back by fans",
+    "what": "Free revival of one of the first VR MMOs, which shut down in 2025; the developers released the server and client files.",
+    "why": "Rare case of a dead online game handed to its community.",
+    "mine": "Your Quest.",
+    "url": "https://reddit.com/comments/1ytjzsg"
+   },
+   {
+    "h": "🧠 NVIDIA brings 1 to 3.5 bit weights to llama.cpp",
+    "what": "Four pull requests for a new 'PRQ' format family, ahead of an unreleased Nemotron model.",
+    "why": "Lower-bit formats squeeze bigger models into less memory.",
+    "mine": "Could stretch what fits on a 48 GB Mac.",
+    "url": "https://reddit.com/comments/1ytkuxg"
+   },
+   {
+    "h": "🧠 Big models, still no 48 GB winner",
+    "what": "Ling-3.3-flash is 560B parameters with 25B active; Tencent's Hy4.1-flash GGUFs need about 59 GB minimum.",
+    "why": "Nothing new beats Qwen4-35B-A3B at 48 GB yet.",
+    "mine": "No alert for a 48 GB mini.",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "title": "Christmas Day: MiSTer for vertical cabs, Zelda OoT in VR, the 48 GB gap",
   "items": [
