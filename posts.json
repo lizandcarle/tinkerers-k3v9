@@ -1,5 +1,81 @@
 [
  {
+  "date": "2026-12-27",
+  "title": "Sunday: one-second boots, Dead Space in a Quest, steer with your chair",
+  "items": [
+   {
+    "h": "🎮 PaperPlaneOS v0.2.0 boots Anbernic H700 devices in under a second",
+    "what": "Custom firmware with an in-game switcher and a dual-SD mode that detects games from muOS, Knulli and others.",
+    "why": "Boot faster than other firmware wakes from sleep.",
+    "mine": "Fits your RG35XX SP (H700, muOS).",
+    "url": "https://reddit.com/comments/1yui1m6"
+   },
+   {
+    "h": "🎮 Retroid Pocket Flip 3: clear purple and dimensions",
+    "what": "Bigger than the AYN Thor; ships end of January.",
+    "why": "The clamshell race continues.",
+    "mine": "Not for your kit.",
+    "url": "https://reddit.com/comments/1yu1x6w"
+   },
+   {
+    "h": "🥽 Dead Space (2008) standalone on Quest, v1.0",
+    "what": "A native Quest port with stereo rendering and manual reload, from the Dead Space 2 VR modder.",
+    "why": "Flat-to-VR at its scariest.",
+    "mine": "Your Quest; check the readme for game files.",
+    "url": "https://github.com/chortdev/DeadSpaceQuestStandalone/releases"
+   },
+   {
+    "h": "🥽 Medal of Honor: Allied Assault on Quest standalone",
+    "what": "A showcase of the 2002 shooter running natively on Quest 3.",
+    "why": "Another classic finds its way into a headset.",
+    "mine": "Your Quest (watch for a release).",
+    "url": "https://reddit.com/comments/1yuf3q2"
+   },
+   {
+    "h": "🥽 Chairs VR: turn by swivelling your real chair",
+    "what": "A new locomotion system built around office and gaming chairs.",
+    "why": "Comfortable seated VR without stick-turning.",
+    "mine": "Your Quest plus any desk chair.",
+    "url": "https://reddit.com/comments/1yu6kc1"
+   },
+   {
+    "h": "🥽 113 free Quest games, apps and demos from December",
+    "what": "A compiled list with store links.",
+    "why": "A ready-made evening.",
+    "mine": "Your Quest.",
+    "url": "https://reddit.com/comments/1ytxuiu"
+   },
+   {
+    "h": "🥽 Hold Till Morning: mixed-reality horror in your own room",
+    "what": "Free beta; it scans your room and monsters break in through your walls.",
+    "why": "Clever use of Quest room scanning.",
+    "mine": "Your Quest.",
+    "url": "https://reddit.com/comments/1yuf82g"
+   },
+   {
+    "h": "🧠 Telegram's Tiny-ASR: speech recognition in ~30–38 MB",
+    "what": "Quantized multilingual speech-to-text models that run almost anywhere.",
+    "why": "Local transcription without the cloud.",
+    "mine": "A possible local engine for voice-note transcription.",
+    "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+   },
+   {
+    "h": "🧠 Minisforum teases a 96 GB single-slot AI accelerator",
+    "what": "A compact card aimed at running large models locally.",
+    "why": "More memory for local AI in a small box.",
+    "mine": "Interesting; no price yet.",
+    "url": "https://reddit.com/comments/1ytwvlx"
+   },
+   {
+    "h": "🧠 Qwen Flash Next: loved, but wants 64 GB",
+    "what": "r/LocalLLaMA calls it the 'final boss' of local models; its docs target 64 GB Macs.",
+    "why": "The bar for local models keeps rising.",
+    "mine": "No alert for a 48 GB mini.",
+    "url": "https://reddit.com/comments/1yud70d"
+   }
+  ]
+ },
+ {
   "date": "2026-12-26",
   "title": "Boxing Day: Descent in VR, Plex on MiSTer, Megabonk on e-waste",
   "items": [
