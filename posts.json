@@ -1,5 +1,81 @@
 [
  {
+  "date": "2026-12-28",
+  "title": "Monday: Beat Saber to your own music, Qwen4 on a 2019 PC",
+  "items": [
+   {
+    "h": "🎮 New Super Mario Kart ROM hack",
+    "what": "New cups, courses and drivers, with a steep difficulty curve.",
+    "why": "Fresh life for a 1992 classic.",
+    "mine": "Fits your MiSTer SNES core, RG353P and RG35XX SP.",
+    "url": "https://reddit.com/comments/1yva8a4"
+   },
+   {
+    "h": "🎮 ARMSX2 3.1: dual-screen PS2 for 87 games",
+    "what": "Android PS2 emulator adds dual-screen support.",
+    "why": "Clever use of dual-screen handhelds.",
+    "mine": "Not for your kit (Android).",
+    "url": "https://github.com/ARMSX2/ARMSX2/releases"
+   },
+   {
+    "h": "🥽 Crystal Drift: an old Mac game remade for Quest 1",
+    "what": "A free 3D remake of a classic Macintosh arcade game, built for the original Quest.",
+    "why": "Retro and VR in one, made for old hardware.",
+    "mine": "Runs on any Quest.",
+    "url": "https://sidequestvr.com/app/60813/crystal-drift"
+   },
+   {
+    "h": "🥽 Jigga: Beat Saber-style rhythm to your own music",
+    "what": "Free, open-source VR rhythm game that builds levels from your tracks.",
+    "why": "Your own playlist in a saber workout.",
+    "mine": "Your Quest; pairs with the Beat Saber exercise sessions.",
+    "url": "https://github.com/MRIIOT/jigga"
+   },
+   {
+    "h": "🥽 Bluewater 1942: free carrier flight sim",
+    "what": "F4F Wildcat and A6M Zero, carrier take-offs and landings, dogfights.",
+    "why": "Landing on the deck is the real boss fight.",
+    "mine": "Quest 3/3S.",
+    "url": "https://reddit.com/comments/1yuw5hi"
+   },
+   {
+    "h": "🥽 Mixed-reality 'invisibility cloak'",
+    "what": "Gunpowder Playground camouflages real players in a living-room shooter.",
+    "why": "Clever use of passthrough.",
+    "mine": "Quest 3/3S.",
+    "url": "https://reddit.com/comments/1yvcjwi"
+   },
+   {
+    "h": "🥽 Elsewhere: PC, Mac and phone in one VR room",
+    "what": "Floats all your device screens around you in the headset.",
+    "why": "A virtual desk for every machine.",
+    "mine": "Your Quest plus any Mac.",
+    "url": "https://reddit.com/comments/1yusaa3"
+   },
+   {
+    "h": "🧠 Qwen4-35B at 160 tok/s on a 2019 PC",
+    "what": "12 GB RTX 3060, 24 GB RAM and a SATA SSD, with 512K context.",
+    "why": "Strong local AI no longer needs big iron.",
+    "mine": "Relevant to the Mac mini decision.",
+    "url": "https://reddit.com/comments/1yuz3ok"
+   },
+   {
+    "h": "🧠 A 10 GB Muse Glimmer 1.5 that punches above its size",
+    "what": "r/LocalLLaMA's top post asks how a 10 GB build performs so well.",
+    "why": "Quantization keeps improving.",
+    "mine": "Good news for running Glimmer locally.",
+    "url": "https://reddit.com/comments/1yusp8m"
+   },
+   {
+    "h": "🧠 Qwen4 'cassettes': swappable expert slots",
+    "what": "16 rarely used experts extracted into 33.6 MB plug-in files.",
+    "why": "Hackable model internals, mixtape style.",
+    "mine": "Curiosity only.",
+    "url": "https://reddit.com/comments/1yuyaps"
+   }
+  ]
+ },
+ {
   "date": "2026-12-27",
   "title": "Sunday: one-second boots, Dead Space in a Quest, steer with your chair",
   "items": [
