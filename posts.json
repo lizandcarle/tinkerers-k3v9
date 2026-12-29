@@ -1,5 +1,74 @@
 [
  {
+  "date": "2026-12-29",
+  "title": "DS on the MiSTer",
+  "items": [
+   {
+    "h": "NDS core: 100% FPGA, full speed, save states",
+    "what": "NDS4MiSTer v2.0.1.",
+    "why": "",
+    "mine": "Both MiSTers.",
+    "url": "https://reddit.com/comments/1yvrpsr"
+   },
+   {
+    "h": "z486 core speed jump",
+    "what": "3DBench 86 to 106 FPS.",
+    "why": "",
+    "mine": "MiSTer DOS.",
+    "url": "https://github.com/nand2mario/z486_MiSTer/releases"
+   },
+   {
+    "h": "A9000 Amiga-style keyboard case",
+    "what": "Free 3D-printable MiSTer case.",
+    "why": "",
+    "mine": "",
+    "url": "https://reddit.com/comments/1yt7rve"
+   },
+   {
+    "h": "Plex + Jellyfin for MiSTer 1.0",
+    "what": "Out of beta, no Patreon gate.",
+    "why": "",
+    "mine": "",
+    "url": "https://reddit.com/comments/1ys1202"
+   },
+   {
+    "h": "No One Lives Forever on Quest",
+    "what": "Source port fan project.",
+    "why": "",
+    "mine": "Quest.",
+    "url": "https://github.com/GenWorldOfficial/nolfsrc-android/releases"
+   },
+   {
+    "h": "85+ free browser games on Quest",
+    "what": "A collection of WebXR games.",
+    "why": "",
+    "mine": "Quest.",
+    "url": "https://reddit.com/comments/1yvk4lu"
+   },
+   {
+    "h": "4B model plays Red Alert 2",
+    "what": "1v7 Brutal on a 2.76 GB GGUF.",
+    "why": "",
+    "mine": "",
+    "url": "https://reddit.com/comments/1yvhf89"
+   },
+   {
+    "h": "Unsloth Qwen4-35B-A3B GGUFs (UD3.5)",
+    "what": "New strongest quants claimed.",
+    "why": "",
+    "mine": "Mac mini decision.",
+    "url": "https://reddit.com/comments/1yvptcd"
+   },
+   {
+    "h": "Open-weights fight",
+    "what": "Hinton vs a Yale professor in Fortune.",
+    "why": "",
+    "mine": "",
+    "url": "https://reddit.com/comments/1yw158n"
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "title": "Monday: Beat Saber to your own music, Qwen4 on a 2019 PC",
   "items": [
