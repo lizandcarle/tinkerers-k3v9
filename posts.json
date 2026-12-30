@@ -1,5 +1,81 @@
 [
  {
+  "date": "2026-12-30",
+  "title": "Mario Galaxy in real 3D",
+  "items": [
+   {
+    "h": "Mario Galaxy in 3D on Quest 2 (DolphinXR)",
+    "what": "GameCube/Wii emulation in stereo 3D.",
+    "why": "",
+    "mine": "Quest.",
+    "url": "https://reddit.com/comments/1ywrn7h"
+   },
+   {
+    "h": "Thief VR mod coming to standalone Quest",
+    "what": "Thief Gold/2/T1 Remaster.",
+    "why": "",
+    "mine": "Quest.",
+    "url": "https://reddit.com/comments/1ywpc1u"
+   },
+   {
+    "h": "XRd: Virtual Desktop-style streamer for Linux",
+    "what": "SteamVR/OpenXR from a Linux box.",
+    "why": "",
+    "mine": "Quest.",
+    "url": "https://reddit.com/comments/1yx1n3t"
+   },
+   {
+    "h": "Quest settings mention SD Express",
+    "what": "Hint of a card slot on Quest 4.",
+    "why": "",
+    "mine": "",
+    "url": "https://reddit.com/comments/1ywexke"
+   },
+   {
+    "h": "3D-printed Quest 3S strap pin fix",
+    "what": "No glue.",
+    "why": "",
+    "mine": "Quest.",
+    "url": "https://reddit.com/comments/1ywo2vd"
+   },
+   {
+    "h": "PS2 on two screens",
+    "what": "Dual-screen handheld trick.",
+    "why": "",
+    "mine": "",
+    "url": "https://youtube.com/watch?v=nSPQz64ud1Q"
+   },
+   {
+    "h": "100 handhelds down to 10",
+    "what": "A veteran collector's keepers.",
+    "why": "",
+    "mine": "RG353P, RG35XX SP.",
+    "url": "https://reddit.com/comments/1yx40qv"
+   },
+   {
+    "h": "Spillover stem splitter",
+    "what": "AI-built app on Facebook's Stem Fission.",
+    "why": "",
+    "mine": "",
+    "url": "https://reddit.com/comments/1ywjxag"
+   },
+   {
+    "h": "nimblechonk: 95B model at 200 tps",
+    "what": "Mistral 5 Nano on one gaming GPU + 32GB RAM.",
+    "why": "",
+    "mine": "Mac decision.",
+    "url": "https://reddit.com/comments/1yworj6"
+   },
+   {
+    "h": "Best Local LLMs, December 2026",
+    "what": "Community cheat sheet.",
+    "why": "",
+    "mine": "Mac decision.",
+    "url": "https://reddit.com/comments/1ywjlws"
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "title": "DS on the MiSTer",
   "items": [
