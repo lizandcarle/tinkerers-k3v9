@@ -1,5 +1,81 @@
 [
  {
+  "date": "2026-12-31",
+  "title": "SteamOS on a Quest 2",
+  "items": [
+   {
+    "h": "SteamOS on Quest 2",
+    "what": "A developer boots Valve's SteamOS on a Quest 2 via kexec; code on GitHub.",
+    "why": "Turns an aging headset into a wearable Linux gaming computer.",
+    "mine": "Watch if your Quest is a 2.",
+    "url": "https://reddit.com/comments/1yxx2i3"
+   },
+   {
+    "h": "Steel Battalion mod port to Quest 3",
+    "what": "The 2002 Xbox mech game that needed a $200 40-button controller.",
+    "why": "VR makes the cockpit switches reachable; a game rescued from its era.",
+    "mine": "Quest.",
+    "url": "https://reddit.com/comments/1yxfib2"
+   },
+   {
+    "h": "Ochord one-handed chord keyboard",
+    "what": "Handheld chord keyboard for typing in VR without looking.",
+    "why": "Solves pointing at floating keys.",
+    "mine": "",
+    "url": "https://reddit.com/comments/1yxm1ya"
+   },
+   {
+    "h": "Theremin 2.0 on Quest",
+    "what": "Playable air theremin, right hand pitch, left volume.",
+    "why": "A real instrument, not a toy.",
+    "mine": "Quest.",
+    "url": "https://reddit.com/comments/1yxnufh"
+   },
+   {
+    "h": "Stardew on a cheap handheld via AI-built OS",
+    "what": "Codex helped build an Alpine Linux OS for a gift handheld.",
+    "why": "Vibe-coding in one post.",
+    "mine": "",
+    "url": "https://reddit.com/comments/1yx78v9"
+   },
+   {
+    "h": "FF Pixel Remasters slimmed for handhelds",
+    "what": "Fan rebuild in a lighter engine keeping new soundtracks.",
+    "why": "Targets budget devices.",
+    "mine": "RK3566/H700 class: RG353P, RG35XX SP.",
+    "url": "https://github.com/typing-cat/FFPR-ReIMPed"
+   },
+   {
+    "h": "Into the Breach for PortMaster",
+    "what": "AI-assisted port, testers wanted.",
+    "why": "PortMaster = one-click ports.",
+    "mine": "ROCKNIX/muOS on your Anbernics.",
+    "url": "https://reddit.com/comments/1yx8xpz"
+   },
+   {
+    "h": "Pentium MMX MiSTer core thread",
+    "what": "80-120 MHz Pentium MMX core discussion.",
+    "why": "MiSTer PC climbing toward late-90s Windows.",
+    "mine": "Your MiSTers.",
+    "url": "https://misterfpga.org/viewtopic.php?t=11298"
+   },
+   {
+    "h": "Unsloth Creative Studio",
+    "what": "Local image, audio and video generation in one app, Mac included.",
+    "why": "Nothing sent to the cloud.",
+    "mine": "Mac decision.",
+    "url": "https://reddit.com/comments/1yxc53x"
+   },
+   {
+    "h": "13W chip with 24GB for local AI",
+    "what": "Houmo M50 low-power accelerator.",
+    "why": "Could make local AI cheaper.",
+    "mine": "Mac decision.",
+    "url": "https://reddit.com/comments/1yx803x"
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "title": "Mario Galaxy in real 3D",
   "items": [
