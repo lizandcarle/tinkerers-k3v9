@@ -1,5 +1,46 @@
 [
  {
+  "date": "2027-01-01",
+  "title": "Someone cracked the Quest 3 bootloader",
+  "items": [
+   {
+    "h": "Quest 3 bootloader unlocker",
+    "what": "A tool called Quest3Unlocker appeared on GitHub claiming to unlock the Quest 3 bootloader, which Meta has kept sealed since launch. Even the poster sounds astonished it exists.",
+    "why": "An unlocked bootloader is the door to custom operating systems, the way SteamOS got onto a Quest 2 yesterday. Treat it as unverified for now: bricking a headset is the usual tuition fee.",
+    "mine": "Watch, do not run, until others confirm it.",
+    "url": "https://github.com/GoshaByte/Quest3Unlocker"
+   },
+   {
+    "h": "Red Dead Redemption 2 in proper VR",
+    "what": "A modder called iAmTheWow posted combat footage of an RDR2 mod with motion controls, full 6DOF movement, stereo 3D and voice commands. He says he has spent over 1,000 hours on it and it is nearly finished.",
+    "why": "Most flat-game VR mods are a screen strapped to your face; this one puts your hands in the game. It is PC VR, so it needs the headset tethered to a gaming PC.",
+    "mine": "",
+    "url": "https://www.youtube.com/watch?v=EJtYwIYIFE8"
+   },
+   {
+    "h": "The Last of Us, VR edition teaser",
+    "what": "Talemann, known for ambitious VR conversions, dropped a first trailer for a Last of Us VR mod. He promises a mode that never fades to black, and has named it puke mode.",
+    "why": "Honest labelling is rare in this hobby and should be rewarded.",
+    "mine": "",
+    "url": "https://www.youtube.com/watch?v=tFEDRa-2_KM"
+   },
+   {
+    "h": "A teenager built his own VR headset",
+    "what": "After no Quest 3S turned up at Christmas, a young maker built a homemade headset with hand tracking and one Beat Saber clone with a single sword. The code is open on GitHub as batash-vr.",
+    "why": "This is the Apple II kit spirit in 2027: the present did not arrive, so he soldered one.",
+    "mine": "",
+    "url": "https://github.com/P-Tanjim/batash-vr"
+   },
+   {
+    "h": "An Unreal-style demo on the Apple II",
+    "what": "A demoscene coder released Surreal, a tribute to the 1998 Unreal flyby, running on an Apple ][. The disk image is free on GitHub.",
+    "why": "Making a 1 MHz machine impersonate a 3D engine is the purest form of showing off. In the same spirit, r/vintagecomputing has just banned showcases that only look vintage: real hardware or it did not happen.",
+    "mine": "",
+    "url": "https://github.com/TheRetroCrew/surreal"
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "title": "SteamOS on a Quest 2",
   "items": [
