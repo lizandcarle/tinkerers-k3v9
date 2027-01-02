@@ -1,5 +1,67 @@
 [
  {
+  "date": "2027-01-02",
+  "title": "The Quest jailbreak grows up",
+  "items": [
+   {
+    "h": "Quest 2/3/3S bootloader unlock",
+    "what": "A Qualcomm exploit unlocks current Meta headsets on the latest firmware.",
+    "why": "Unlocked headsets fail the controller check, so they are controllerless for now.",
+    "mine": "Look, don't touch.",
+    "url": "https://reddit.com/comments/1yzbyyn"
+   },
+   {
+    "h": "Mega Man 9 EX for MiSTer",
+    "what": "v1.0 homebrew release, Wii version coming.",
+    "why": "A fake-NES game on fake-NES hardware.",
+    "mine": "MiSTer x3.",
+    "url": "https://youtu.be/R3ypyZVyeWQ"
+   },
+   {
+    "h": "FPGB Mini in the wild",
+    "what": "A pocket FPGA Game Boy that recreates the chip in hardware.",
+    "why": "MiSTer accuracy in a pocket.",
+    "mine": "",
+    "url": "https://reddit.com/comments/1yytrga"
+   },
+   {
+    "h": "Konkr Pocket Advance",
+    "what": "An emulation handheld styled like the widescreen GBA.",
+    "why": "The look is the point.",
+    "mine": "",
+    "url": "https://reddit.com/comments/1yzbk04"
+   },
+   {
+    "h": "Games set in 2027",
+    "what": "Annual r/SBCGaming list of games set in the current year.",
+    "why": "A pointless, perfect way to pick a game.",
+    "mine": "",
+    "url": "https://reddit.com/comments/1yz2cfu"
+   },
+   {
+    "h": "512K context on an RTX 3060",
+    "what": "Qwen4-35B's cache cut from 10 GB to 1 GB with a small trained codec.",
+    "why": "Mid-range cards keep catching up for local AI.",
+    "mine": "Local LLM box question.",
+    "url": "https://reddit.com/comments/1yz92om"
+   },
+   {
+    "h": "Quest sale ends in two days",
+    "what": "Cities VR $2, Shadow Point $3, Bulletstorm VR $5.",
+    "why": "Cheap enough to try all three.",
+    "mine": "Quest.",
+    "url": "https://reddit.com/comments/1yz7xdz"
+   },
+   {
+    "h": "Hold Till Morning",
+    "what": "Mixed-reality survival horror from an Irish solo dev.",
+    "why": "Monsters through your real walls.",
+    "mine": "Quest 3 only.",
+    "url": "https://reddit.com/comments/1yz7433"
+   }
+  ]
+ },
+ {
   "date": "2027-01-01",
   "title": "Someone cracked the Quest 3 bootloader",
   "items": [
